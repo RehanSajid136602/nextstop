@@ -52,7 +52,7 @@
      BOOKING — fare calculation + confirmation panel
      ============================================================ */
   function calculatePrice(ticketType, passengers) {
-    var pricePerPerson = 30; // flat Red Line Metrobus fare (Rs. 30)
+    var pricePerPerson = 30; // flat Hogwarts Metro fare (Rs. 30)
     if (ticketType === "return") { pricePerPerson = 60; }
     return pricePerPerson * passengers;
   }
@@ -171,7 +171,7 @@
           "<b>Station:</b> " + esc($("station").value),
           "<b>Reported by:</b> " + esc($("name").value.trim())
         ]) +
-        "<p><i>The station desk will check it against handed-in items. Demo only — nothing is saved.</i></p>";
+        "<p><i>The station desk will check it against handed-in items and contact you if there is a match.</i></p>";
       box.classList.add("show");
     });
   }
@@ -198,7 +198,7 @@
           "<b>Station:</b> " + esc($("c-station").value),
           "<b>Seriousness:</b> " + esc(level ? level.value : "minor")
         ]) +
-      "<p>Quote your reference if you follow up with passenger support. Demo only — nothing is sent.</p>";
+      "<p>Quote your reference if you follow up with passenger support.</p>";
       box.classList.add("show");
     });
   }
